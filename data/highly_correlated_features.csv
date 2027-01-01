@@ -1,0 +1,22 @@
+Feature 1,Feature 2,Correlation
+mean radius,mean perimeter,0.9978146993019575
+mean radius,mean area,0.9867402295052328
+mean radius,worst radius,0.9692556997327061
+mean radius,worst perimeter,0.9644391861907806
+mean radius,worst area,0.9405152679316658
+mean texture,worst texture,0.9116710499912944
+mean perimeter,mean area,0.9859603483693291
+mean perimeter,worst radius,0.9693317615270552
+mean perimeter,worst perimeter,0.9700056482570041
+mean perimeter,worst area,0.9410849762558399
+mean area,worst radius,0.9607254865868463
+mean area,worst perimeter,0.9567135109528391
+mean area,worst area,0.9581774616432929
+mean concavity,mean concave points,0.920598049414346
+mean concave points,worst concave points,0.9122498705461597
+radius error,perimeter error,0.9747049070835083
+radius error,area error,0.9515576302547227
+perimeter error,area error,0.9391622393607001
+worst radius,worst perimeter,0.9937194638102951
+worst radius,worst area,0.983107448322974
+worst perimeter,worst area,0.9766650832240049

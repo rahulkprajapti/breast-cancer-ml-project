@@ -1,0 +1,4 @@
+Model,Average Precision,Precision,Recall,F1,ROC AUC,Best Parameters,Number of Configurations
+AdaBoost,0.9951181555725517,0.9762374627270264,0.9470588235294117,0.9609916988128233,0.9964912280701755,"{""model__learning_rate"": 1.0, ""model__n_estimators"": 200}",9
+Logistic Regression,0.9949413585778274,0.9771428571428572,0.9529411764705882,0.9640480895915677,0.9957688338493291,"{""model__C"": 1, ""model__class_weight"": null}",8
+SVM,0.9947595050381428,0.9830065359477125,0.9529411764705882,0.9668576806570661,0.9953560371517028,"{""model__C"": 10, ""model__gamma"": 0.01, ""model__kernel"": ""rbf""}",9
